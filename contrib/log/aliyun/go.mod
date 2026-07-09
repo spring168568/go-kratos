@@ -3,8 +3,9 @@ module github.com/go-kratos/kratos/contrib/log/aliyun/v2
 go 1.16
 
 require (
-	github.com/aliyun/aliyun-log-go-sdk v0.1.37
+	github.com/aliyun/aliyun-log-go-sdk v0.1.122
 	github.com/go-kratos/kratos/v2 v2.5.1
+	github.com/pierrec/lz4 v2.6.0+incompatible // indirect
 	google.golang.org/protobuf v1.28.1
 )
 
